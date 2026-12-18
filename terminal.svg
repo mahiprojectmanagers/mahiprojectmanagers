@@ -1,0 +1,78 @@
+<svg width="800" height="270" viewBox="0 0 800 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .title { font: 400 12px 'Segoe UI', Tahoma, sans-serif; fill: #CCCCCC; }
+    .prompt { font: 400 14px 'Consolas', 'Courier New', monospace; fill: #CCCCCC; }
+    .cmd { font: 400 14px 'Consolas', 'Courier New', monospace; fill: #FFFFFF; }
+    .accent { font: 700 14px 'Consolas', 'Courier New', monospace; fill: #58A6FF; }
+    .output { font: 400 14px 'Consolas', 'Courier New', monospace; fill: #A3B1C2; }
+    .ok { font: 400 14px 'Consolas', 'Courier New', monospace; fill: #3FB950; }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .line1 { opacity: 0; animation: fadeIn 0.2s ease-out 0.3s forwards; }
+    .line2 { opacity: 0; animation: fadeIn 0.2s ease-out 0.9s forwards; }
+    .line3 { opacity: 0; animation: fadeIn 0.2s ease-out 1.5s forwards; }
+    .line4 { opacity: 0; animation: fadeIn 0.2s ease-out 2.1s forwards; }
+    .line5 { opacity: 0; animation: fadeIn 0.2s ease-out 2.7s forwards; }
+    .line6 { opacity: 0; animation: fadeIn 0.2s ease-out 3.3s forwards; }
+    .cursor { animation: blink 1s step-end infinite; }
+  </style>
+
+  
+  <rect x="0.5" y="0.5" width="799" height="269" rx="8" fill="#0C0C0C" stroke="#30363D" />
+
+  
+  <path d="M1 8.5C1 4.35786 4.35786 1 8.5 1H791.5C795.642 1 799 4.35786 799 8.5V32H1V8.5Z" fill="#1F1F1F" />
+  <line x1="1" y1="32" x2="799" y2="32" stroke="#30363D" />
+
+  
+  <rect x="14" y="10" width="14" height="12" rx="1.5" fill="#0C0C0C" stroke="#8B949E" stroke-width="1.2" />
+  <text x="16.5" y="19" font-family="Consolas, monospace" font-size="8" fill="#FFFFFF">&gt;_</text>
+  <text x="36" y="20" class="title">Command Prompt — mahiprojectmanagers</text>
+
+  
+  <line x1="704" y1="16" x2="714" y2="16" stroke="#CCCCCC" stroke-width="1.2" />
+  <rect x="739" y="11" width="10" height="10" stroke="#CCCCCC" stroke-width="1.2" />
+  <line x1="774" y1="11" x2="784" y2="21" stroke="#CCCCCC" stroke-width="1.2" />
+  <line x1="784" y1="11" x2="774" y2="21" stroke="#CCCCCC" stroke-width="1.2" />
+
+  
+  <text x="20" y="56" class="output">Microsoft Windows [Version 10.0.22631.4460]</text>
+  <text x="20" y="74" class="output">(c) Mahi Project Managers Workspace. All rights reserved.</text>
+
+  
+  <g class="line1">
+    <text x="20" y="106" class="prompt">C:\Users\Workspace&gt;</text>
+    <text x="176" y="106" class="cmd">whoami /role</text>
+  </g>
+  <g class="line2">
+    <text x="20" y="126" class="accent">Mahi Project Managers</text>
+    <text x="204" y="126" class="output">| Software Engineering &amp; Release Coordination</text>
+  </g>
+
+  
+  <g class="line3">
+    <text x="20" y="158" class="prompt">C:\Users\Workspace&gt;</text>
+    <text x="176" y="158" class="cmd">git status --collaboration</text>
+  </g>
+  <g class="line4">
+    <text x="20" y="178" class="ok">[ACTIVE]</text>
+    <text x="92" y="178" class="output">Pull Requests, Code Review, CI/CD &amp; Open Tooling</text>
+  </g>
+
+  
+  <g class="line5">
+    <text x="20" y="210" class="prompt">C:\Users\Workspace&gt;</text>
+    <text x="176" y="210" class="cmd">echo "Privacy Mode: Enabled"</text>
+  </g>
+  <g class="line6">
+    <text x="20" y="230" class="ok">Privacy Mode: Enabled</text>
+    <text x="20" y="252" class="prompt">C:\Users\Workspace&gt;</text>
+    <rect x="176" y="240" width="8" height="14" fill="#CCCCCC" class="cursor" />
+  </g>
+</svg>
